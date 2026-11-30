@@ -1,1 +1,4 @@
 overrides.json
+out/
+*.py
+*.txt
