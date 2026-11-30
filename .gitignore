@@ -2,3 +2,5 @@ overrides.json
 out/
 *.py
 *.txt
+.tennis_cache/
+.stfolder/
