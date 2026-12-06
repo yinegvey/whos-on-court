@@ -1,6 +1,8 @@
 overrides.json
+processed_tournaments.json
 out/
 *.py
 *.txt
+*.html
 .tennis_cache/
 .stfolder/
