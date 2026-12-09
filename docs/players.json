@@ -255,7 +255,7 @@
  {
   "achievement": "Won 66 career singles titles",
   "aliases": [],
-  "backhand": null,
+  "backhand": "two-handed",
   "best_ranking": 1,
   "best_ranking_year": 1977,
   "birth_country": "SE",
@@ -301,7 +301,7 @@
  {
   "achievement": "Won 72 career singles titles",
   "aliases": [],
-  "backhand": null,
+  "backhand": "one-handed",
   "best_ranking": 1,
   "best_ranking_year": 1961,
   "birth_country": "AU",
@@ -439,7 +439,7 @@
  {
   "achievement": "Won 27 career singles titles",
   "aliases": [],
-  "backhand": null,
+  "backhand": "one-handed",
   "best_ranking": 3,
   "best_ranking_year": 1989,
   "birth_country": "AR",
@@ -462,7 +462,7 @@
  {
   "achievement": null,
   "aliases": [],
-  "backhand": null,
+  "backhand": "two-handed",
   "best_ranking": 54,
   "best_ranking_year": 2025,
   "birth_country": "RU",
@@ -485,7 +485,7 @@
  {
   "achievement": "Won 64 career singles titles",
   "aliases": [],
-  "backhand": null,
+  "backhand": "one-handed",
   "best_ranking": 1,
   "best_ranking_year": 1973,
   "birth_country": "RO",
@@ -1727,7 +1727,7 @@
  {
   "achievement": "Won 36 career singles titles",
   "aliases": [],
-  "backhand": null,
+  "backhand": "two-handed",
   "best_ranking": 1,
   "best_ranking_year": 2005,
   "birth_country": "RU",
@@ -2026,7 +2026,7 @@
  {
   "achievement": "Won 3 career singles titles",
   "aliases": [],
-  "backhand": null,
+  "backhand": "two-handed",
   "best_ranking": 30,
   "best_ranking_year": 2025,
   "birth_country": "US",
@@ -2532,7 +2532,7 @@
  {
   "achievement": "Won 5 career singles titles",
   "aliases": [],
-  "backhand": null,
+  "backhand": "one-handed",
   "best_ranking": 9,
   "best_ranking_year": 2003,
   "birth_country": "TH",
@@ -2693,7 +2693,7 @@
  {
   "achievement": "Won 3 career singles titles",
   "aliases": [],
-  "backhand": null,
+  "backhand": "two-handed",
   "best_ranking": 12,
   "best_ranking_year": 2018,
   "birth_country": "HR",
@@ -2785,7 +2785,7 @@
  {
   "achievement": "Won 2 career singles titles",
   "aliases": [],
-  "backhand": null,
+  "backhand": "two-handed",
   "best_ranking": 27,
   "best_ranking_year": 2016,
   "birth_country": "US",
@@ -2808,7 +2808,7 @@
  {
   "achievement": "Won 5 career singles titles",
   "aliases": [],
-  "backhand": null,
+  "backhand": "one-handed",
   "best_ranking": 5,
   "best_ranking_year": 2000,
   "birth_country": "FR",
@@ -2854,7 +2854,7 @@
  {
   "achievement": "Won 2 career singles titles",
   "aliases": [],
-  "backhand": null,
+  "backhand": "one-handed",
   "best_ranking": 38,
   "best_ranking_year": 2017,
   "birth_country": "BE",
@@ -2900,7 +2900,7 @@
  {
   "achievement": "Won 77 career singles titles",
   "aliases": [],
-  "backhand": null,
+  "backhand": "one-handed",
   "best_ranking": 1,
   "best_ranking_year": 1980,
   "birth_country": "DE",
@@ -2923,7 +2923,7 @@
  {
   "achievement": "Won 33 career singles titles",
   "aliases": [],
-  "backhand": null,
+  "backhand": "two-handed",
   "best_ranking": 1,
   "best_ranking_year": 1988,
   "birth_country": "SE",
@@ -3222,7 +3222,7 @@
  {
   "achievement": "Won 4 career singles titles",
   "aliases": [],
-  "backhand": null,
+  "backhand": "two-handed",
   "best_ranking": 7,
   "best_ranking_year": 2022,
   "birth_country": "US",
@@ -3337,7 +3337,7 @@
  {
   "achievement": "Won 3 career singles titles",
   "aliases": [],
-  "backhand": null,
+  "backhand": "one-handed",
   "best_ranking": 13,
   "best_ranking_year": 2004,
   "birth_country": "RO",
@@ -3567,7 +3567,7 @@
  {
   "achievement": "Won 94 career singles titles",
   "aliases": [],
-  "backhand": null,
+  "backhand": "one-handed",
   "best_ranking": 1,
   "best_ranking_year": 1983,
   "birth_country": "CZ",
@@ -3636,7 +3636,7 @@
  {
   "achievement": null,
   "aliases": [],
-  "backhand": null,
+  "backhand": "two-handed",
   "best_ranking": 51,
   "best_ranking_year": 2024,
   "birth_country": "MX",
@@ -3705,7 +3705,7 @@
  {
   "achievement": "Won 5 career singles titles",
   "aliases": [],
-  "backhand": null,
+  "backhand": "two-handed",
   "best_ranking": 4,
   "best_ranking_year": 2020,
   "birth_country": "RU",
@@ -3843,7 +3843,7 @@
  {
   "achievement": "Won 41 career singles titles",
   "aliases": [],
-  "backhand": null,
+  "backhand": "one-handed",
   "best_ranking": 1,
   "best_ranking_year": 1990,
   "birth_country": "SE",
@@ -4096,7 +4096,7 @@
  {
   "achievement": "Won 16 career singles titles",
   "aliases": [],
-  "backhand": null,
+  "backhand": "one-handed",
   "best_ranking": 3,
   "best_ranking_year": 2014,
   "birth_country": "CH",
@@ -4372,7 +4372,7 @@
  {
   "achievement": "Won 62 career singles titles",
   "aliases": [],
-  "backhand": null,
+  "backhand": "one-handed",
   "best_ranking": 2,
   "best_ranking_year": 1975,
   "birth_country": "AR",
@@ -4441,7 +4441,7 @@
  {
   "achievement": "Won 11 career singles titles",
   "aliases": [],
-  "backhand": null,
+  "backhand": "one-handed",
   "best_ranking": 1,
   "best_ranking_year": 1999,
   "birth_country": "AU",
@@ -4510,7 +4510,7 @@
  {
   "achievement": "Won 2 career singles titles",
   "aliases": [],
-  "backhand": null,
+  "backhand": "two-handed",
   "best_ranking": 34,
   "best_ranking_year": 2023,
   "birth_country": "RU",
@@ -4717,7 +4717,7 @@
  {
   "achievement": "Won 11 career singles titles",
   "aliases": [],
-  "backhand": null,
+  "backhand": "one-handed",
   "best_ranking": 5,
   "best_ranking_year": 2007,
   "birth_country": "CL",
@@ -4763,7 +4763,7 @@
  {
   "achievement": "Won 23 career doubles titles but no singles title",
   "aliases": [],
-  "backhand": null,
+  "backhand": "two-handed",
   "best_ranking": 36,
   "best_ranking_year": 2019,
   "birth_country": "FR",
@@ -4786,7 +4786,7 @@
  {
   "achievement": "Won 16 career singles titles",
   "aliases": [],
-  "backhand": null,
+  "backhand": "one-handed",
   "best_ranking": 7,
   "best_ranking_year": 2007,
   "birth_country": "FR",
@@ -4993,7 +4993,7 @@
  {
   "achievement": "Won 12 career singles titles",
   "aliases": [],
-  "backhand": null,
+  "backhand": "one-handed",
   "best_ranking": 5,
   "best_ranking_year": 2006,
   "birth_country": "ES",
@@ -5085,7 +5085,7 @@
  {
   "achievement": "Won 44 career singles titles",
   "aliases": [],
-  "backhand": null,
+  "backhand": "one-handed",
   "best_ranking": 1,
   "best_ranking_year": 1996,
   "birth_country": "AT",
@@ -5108,7 +5108,7 @@
  {
   "achievement": "Won 10 career singles titles",
   "aliases": [],
-  "backhand": null,
+  "backhand": "one-handed",
   "best_ranking": 8,
   "best_ranking_year": 2008,
   "birth_country": "RU",
@@ -5200,7 +5200,7 @@
  {
   "achievement": "Won 1 career singles title",
   "aliases": [],
-  "backhand": null,
+  "backhand": "one-handed",
   "best_ranking": 18,
   "best_ranking_year": 2003,
   "birth_country": "BY",
@@ -5223,7 +5223,7 @@
  {
   "achievement": "Won 11 career singles titles",
   "aliases": [],
-  "backhand": null,
+  "backhand": "one-handed",
   "best_ranking": 4,
   "best_ranking_year": 2002,
   "birth_country": "GB",
@@ -5246,7 +5246,7 @@
  {
   "achievement": "Won 23 career singles titles",
   "aliases": [],
-  "backhand": null,
+  "backhand": "one-handed",
   "best_ranking": 3,
   "best_ranking_year": 1986,
   "birth_country": "FR",
@@ -5338,7 +5338,7 @@
  {
   "achievement": "Won 7 career singles titles",
   "aliases": [],
-  "backhand": null,
+  "backhand": "one-handed",
   "best_ranking": 12,
   "best_ranking_year": 2015,
   "birth_country": "ES",
@@ -5706,7 +5706,7 @@
  {
   "achievement": "Won 24 career singles titles",
   "aliases": [],
-  "backhand": null,
+  "backhand": "one-handed",
   "best_ranking": 2,
   "best_ranking_year": 1997,
   "birth_country": "CZ",
@@ -5775,7 +5775,7 @@
  {
   "achievement": "Won 10 career singles titles",
   "aliases": [],
-  "backhand": null,
+  "backhand": "one-handed",
   "best_ranking": 4,
   "best_ranking_year": 1985,
   "birth_country": "CZ",
@@ -6511,7 +6511,7 @@
  {
   "achievement": "Won 33 career singles titles",
   "aliases": [],
-  "backhand": null,
+  "backhand": "one-handed",
   "best_ranking": 2,
   "best_ranking_year": 1995,
   "birth_country": "ES",
@@ -6557,7 +6557,7 @@
  {
   "achievement": "Won 8 career singles titles",
   "aliases": [],
-  "backhand": null,
+  "backhand": "one-handed",
   "best_ranking": 3,
   "best_ranking_year": 2000,
   "birth_country": "CF",
@@ -6626,7 +6626,7 @@
  {
   "achievement": "Won 55 career singles titles",
   "aliases": [],
-  "backhand": null,
+  "backhand": "one-handed",
   "best_ranking": 2,
   "best_ranking_year": 1975,
   "birth_country": "GB",
@@ -6879,7 +6879,7 @@
  {
   "achievement": "Won 1 career singles title",
   "aliases": [],
-  "backhand": null,
+  "backhand": "two-handed",
   "best_ranking": 20,
   "best_ranking_year": 2017,
   "birth_country": "HR",
@@ -7592,7 +7592,7 @@
  {
   "achievement": "Won 1 career singles title",
   "aliases": [],
-  "backhand": null,
+  "backhand": "two-handed",
   "best_ranking": 20,
   "best_ranking_year": 2017,
   "birth_country": "RU",
@@ -7615,7 +7615,7 @@
  {
   "achievement": "Won 13 career singles titles",
   "aliases": [],
-  "backhand": null,
+  "backhand": "one-handed",
   "best_ranking": 9,
   "best_ranking_year": 2011,
   "birth_country": "ES",
@@ -7753,7 +7753,7 @@
  {
   "achievement": "Won 27 career singles titles",
   "aliases": [],
-  "backhand": null,
+  "backhand": "one-handed",
   "best_ranking": 3,
   "best_ranking_year": 1984,
   "birth_country": "CZ",
@@ -7868,7 +7868,7 @@
  {
   "achievement": "Won 10 career singles titles",
   "aliases": [],
-  "backhand": null,
+  "backhand": "one-handed",
   "best_ranking": 3,
   "best_ranking_year": 2006,
   "birth_country": "BA",
@@ -7891,7 +7891,7 @@
  {
   "achievement": "Won 1 career singles title",
   "aliases": [],
-  "backhand": null,
+  "backhand": "two-handed",
   "best_ranking": 39,
   "best_ranking_year": 2018,
   "birth_country": "RU",
@@ -8650,7 +8650,7 @@
  {
   "achievement": "Won 8 career singles titles",
   "aliases": [],
-  "backhand": null,
+  "backhand": "one-handed",
   "best_ranking": 14,
   "best_ranking_year": 2008,
   "birth_country": "HR",
@@ -8673,7 +8673,7 @@
  {
   "achievement": "Won 5 career singles titles",
   "aliases": [],
-  "backhand": null,
+  "backhand": "one-handed",
   "best_ranking": 21,
   "best_ranking_year": 2011,
   "birth_country": "FR",
@@ -8788,7 +8788,7 @@
  {
   "achievement": "Won 1 career singles title",
   "aliases": [],
-  "backhand": null,
+  "backhand": "one-handed",
   "best_ranking": 73,
   "best_ranking_year": 1998,
   "birth_country": "IN",
@@ -8857,7 +8857,7 @@
  {
   "achievement": "Won 6 career singles titles",
   "aliases": [],
-  "backhand": null,
+  "backhand": "one-handed",
   "best_ranking": 4,
   "best_ranking_year": 1988,
   "birth_country": "AU",
@@ -9018,7 +9018,7 @@
  {
   "achievement": "Won 8 career singles titles",
   "aliases": [],
-  "backhand": null,
+  "backhand": "one-handed",
   "best_ranking": 5,
   "best_ranking_year": 2005,
   "birth_country": "AR",
@@ -9133,7 +9133,7 @@
  {
   "achievement": "Won 5 career singles titles",
   "aliases": [],
-  "backhand": null,
+  "backhand": "one-handed",
   "best_ranking": 23,
   "best_ranking_year": 2011,
   "birth_country": "ES",
@@ -9271,7 +9271,7 @@
  {
   "achievement": "Won 17 career singles titles",
   "aliases": [],
-  "backhand": null,
+  "backhand": "one-handed",
   "best_ranking": 4,
   "best_ranking_year": 1999,
   "birth_country": null,
@@ -9294,7 +9294,7 @@
  {
   "achievement": "Won 4 career singles titles",
   "aliases": [],
-  "backhand": null,
+  "backhand": "two-handed",
   "best_ranking": 12,
   "best_ranking_year": 2008,
   "birth_country": "FR",
@@ -9386,7 +9386,7 @@
  {
   "achievement": "Won 11 career singles titles",
   "aliases": [],
-  "backhand": null,
+  "backhand": "one-handed",
   "best_ranking": 8,
   "best_ranking_year": 1999,
   "birth_country": "AU",
@@ -9524,7 +9524,7 @@
  {
   "achievement": "Won 31 career singles titles",
   "aliases": [],
-  "backhand": null,
+  "backhand": "one-handed",
   "best_ranking": 1,
   "best_ranking_year": 1974,
   "birth_country": "AU",
@@ -9547,7 +9547,7 @@
  {
   "achievement": "Won 2 career singles titles",
   "aliases": [],
-  "backhand": null,
+  "backhand": "one-handed",
   "best_ranking": 24,
   "best_ranking_year": 2005,
   "birth_country": "BE",
@@ -9593,7 +9593,7 @@
  {
   "achievement": "Won 10 career singles titles",
   "aliases": [],
-  "backhand": null,
+  "backhand": "one-handed",
   "best_ranking": 2,
   "best_ranking_year": 1998,
   "birth_country": "CZ",
@@ -9731,7 +9731,7 @@
  {
   "achievement": "Won 12 career doubles titles but no singles title",
   "aliases": [],
-  "backhand": null,
+  "backhand": "one-handed",
   "best_ranking": 36,
   "best_ranking_year": 2009,
   "birth_country": "IT",
@@ -9754,7 +9754,7 @@
  {
   "achievement": "Won 9 career singles titles",
   "aliases": [],
-  "backhand": null,
+  "backhand": "one-handed",
   "best_ranking": 5,
   "best_ranking_year": 1973,
   "birth_country": "CZ",
@@ -9777,7 +9777,7 @@
  {
   "achievement": "Won 12 career singles titles",
   "aliases": [],
-  "backhand": null,
+  "backhand": "one-handed",
   "best_ranking": 6,
   "best_ranking_year": 2002,
   "birth_country": "ES",
@@ -9800,7 +9800,7 @@
  {
   "achievement": "Won 4 career singles titles",
   "aliases": [],
-  "backhand": null,
+  "backhand": "one-handed",
   "best_ranking": 37,
   "best_ranking_year": 2014,
   "birth_country": "FR",
@@ -9846,7 +9846,7 @@
  {
   "achievement": "Won 36 career singles titles",
   "aliases": [],
-  "backhand": null,
+  "backhand": "one-handed",
   "best_ranking": 2,
   "best_ranking_year": 1973,
   "birth_country": "ES",
@@ -9984,7 +9984,7 @@
  {
   "achievement": "Won 2 career singles titles",
   "aliases": [],
-  "backhand": null,
+  "backhand": "one-handed",
   "best_ranking": 19,
   "best_ranking_year": 1997,
   "birth_country": "AU",
@@ -10306,7 +10306,7 @@
  {
   "achievement": "Won 4 career singles titles",
   "aliases": [],
-  "backhand": null,
+  "backhand": "two-handed",
   "best_ranking": 19,
   "best_ranking_year": 1996,
   "birth_country": "AU",
@@ -10398,7 +10398,7 @@
  {
   "achievement": "Won 7 career singles titles",
   "aliases": [],
-  "backhand": null,
+  "backhand": "two-handed",
   "best_ranking": 13,
   "best_ranking_year": 2016,
   "birth_country": "AU",
@@ -10490,7 +10490,7 @@
  {
   "achievement": "Won 10 career singles titles",
   "aliases": [],
-  "backhand": null,
+  "backhand": "one-handed",
   "best_ranking": 4,
   "best_ranking_year": 1976,
   "birth_country": "IT",
@@ -10559,7 +10559,7 @@
  {
   "achievement": null,
   "aliases": [],
-  "backhand": null,
+  "backhand": "two-handed",
   "best_ranking": 60,
   "best_ranking_year": 2021,
   "birth_country": "IT",
@@ -10674,7 +10674,7 @@
  {
   "achievement": null,
   "aliases": [],
-  "backhand": null,
+  "backhand": "two-handed",
   "best_ranking": 30,
   "best_ranking_year": 2026,
   "birth_country": "CN",
@@ -10789,7 +10789,7 @@
  {
   "achievement": "Won 17 career singles titles",
   "aliases": [],
-  "backhand": null,
+  "backhand": "one-handed",
   "best_ranking": 2,
   "best_ranking_year": 1999,
   "birth_country": "ES",
@@ -10812,7 +10812,7 @@
  {
   "achievement": "Won 15 career singles titles",
   "aliases": [],
-  "backhand": null,
+  "backhand": "one-handed",
   "best_ranking": 18,
   "best_ranking_year": 1980,
   "birth_country": "IN",
@@ -11226,7 +11226,7 @@
  {
   "achievement": "Won 45 career singles titles",
   "aliases": [],
-  "backhand": null,
+  "backhand": "one-handed",
   "best_ranking": 1,
   "best_ranking_year": 1968,
   "birth_country": "US",
@@ -11318,7 +11318,7 @@
  {
   "achievement": "Won 109 career singles titles",
   "aliases": [],
-  "backhand": null,
+  "backhand": "two-handed",
   "best_ranking": 1,
   "best_ranking_year": 1974,
   "birth_country": "US",
@@ -11341,7 +11341,7 @@
  {
   "achievement": "Won 23 career singles titles",
   "aliases": [],
-  "backhand": null,
+  "backhand": "two-handed",
   "best_ranking": 1,
   "best_ranking_year": 1992,
   "birth_country": "US",
@@ -11456,7 +11456,7 @@
  {
   "achievement": "Won 14 career singles titles",
   "aliases": [],
-  "backhand": null,
+  "backhand": "one-handed",
   "best_ranking": 4,
   "best_ranking_year": 1989,
   "birth_country": "US",
@@ -11479,7 +11479,7 @@
  {
   "achievement": "Won 26 career singles titles",
   "aliases": [],
-  "backhand": null,
+  "backhand": "one-handed",
   "best_ranking": 3,
   "best_ranking_year": 1978,
   "birth_country": "US",
@@ -11525,7 +11525,7 @@
  {
   "achievement": "Won 15 career singles titles",
   "aliases": [],
-  "backhand": null,
+  "backhand": "one-handed",
   "best_ranking": 2,
   "best_ranking_year": 2002,
   "birth_country": "DE",
@@ -11709,7 +11709,7 @@
  {
   "achievement": "Won 14 career singles titles",
   "aliases": [],
-  "backhand": null,
+  "backhand": "one-handed",
   "best_ranking": 7,
   "best_ranking_year": 1984,
   "birth_country": "ZA",
@@ -11916,7 +11916,7 @@
  {
   "achievement": "Won 21 career singles titles",
   "aliases": [],
-  "backhand": null,
+  "backhand": "one-handed",
   "best_ranking": 3,
   "best_ranking_year": 1984,
   "birth_country": "US",
@@ -12008,7 +12008,7 @@
  {
   "achievement": "Won 16 career singles titles",
   "aliases": [],
-  "backhand": null,
+  "backhand": "one-handed",
   "best_ranking": 4,
   "best_ranking_year": 1979,
   "birth_country": "US",
@@ -12123,7 +12123,7 @@
  {
   "achievement": "Won 2 career singles titles",
   "aliases": [],
-  "backhand": null,
+  "backhand": "one-handed",
   "best_ranking": 56,
   "best_ranking_year": 2016,
   "birth_country": "US",
@@ -12376,7 +12376,7 @@
  {
   "achievement": "Won 18 career singles titles",
   "aliases": [],
-  "backhand": null,
+  "backhand": "one-handed",
   "best_ranking": 2,
   "best_ranking_year": 1993,
   "birth_country": "DE",
@@ -13089,7 +13089,7 @@
  {
   "achievement": null,
   "aliases": [],
-  "backhand": null,
+  "backhand": "two-handed",
   "best_ranking": 82,
   "best_ranking_year": 2026,
   "birth_country": "RU",
@@ -13250,7 +13250,7 @@
  {
   "achievement": "Won 49 career singles titles",
   "aliases": [],
-  "backhand": null,
+  "backhand": "one-handed",
   "best_ranking": 1,
   "best_ranking_year": 1991,
   "birth_country": "DE",
@@ -13388,7 +13388,7 @@
  {
   "achievement": "Won 8 career singles titles",
   "aliases": [],
-  "backhand": null,
+  "backhand": "one-handed",
   "best_ranking": 16,
   "best_ranking_year": 2012,
   "birth_country": "DE",
@@ -13618,7 +13618,7 @@
  {
   "achievement": null,
   "aliases": [],
-  "backhand": null,
+  "backhand": "two-handed",
   "best_ranking": 65,
   "best_ranking_year": 2026,
   "birth_country": "RU",
@@ -13641,7 +13641,7 @@
  {
   "achievement": "Won 17 career singles titles",
   "aliases": [],
-  "backhand": null,
+  "backhand": "one-handed",
   "best_ranking": 3,
   "best_ranking_year": 2020,
   "birth_country": "AT",
