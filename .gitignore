@@ -4,5 +4,6 @@ out/
 *.py
 *.txt
 *.html
+!docs/privacy.html
 .tennis_cache/
 .stfolder/
